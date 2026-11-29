@@ -99,5 +99,6 @@ class CrossTests(unittest.TestCase):
 
 if __name__=='__main__':
     result=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(CrossTests))
+    (ROOT/'logs').mkdir(parents=True, exist_ok=True)
     (ROOT/'logs/v052-unit.json').write_text(json.dumps({'tests':result.testsRun,'failures':len(result.failures),'errors':len(result.errors),'paid_api_calls':0}),encoding='utf-8')
     raise SystemExit(not result.wasSuccessful())
