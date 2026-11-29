@@ -5,7 +5,7 @@
 
 > 2026-11-05 更新了六个工作区、综述写作与Qwen-VL指定页解读。最新操作与边界见 [RESEARCH_V3_GUIDE.md](RESEARCH_V3_GUIDE.md)，下文旧标签名称对应新版侧栏工作区。
 
-> 当前入口已升级为“研证 · 论文证据工作台”。原部署过程与旧接口测试保留在 DEPLOYMENT_REPORT.md，新增功能与验收见 RESEARCH_UPGRADE_REPORT.md。
+> 当前入口已升级为“研证 · 论文证据工作台”。功能与验收见 RESEARCH_UPGRADE_REPORT.md。
 
 > 公网试用准备已将本机 `.env` 切换为 accounts 模式，打开网页需登录。随机管理员凭据仅保存在被 Git 忽略的 `PRIVATE_ACCESS.txt`，勿分享管理员账号。隧道使用与关闭见 `PUBLIC_TRIAL_GUIDE.md`。
 

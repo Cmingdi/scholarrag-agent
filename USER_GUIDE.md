@@ -1,13 +1,13 @@
 > 当前版本0.5.2：本地跨语言检索、实测结果与限制见 [交付报告](V052_DELIVERY_REPORT.md)、[评测报告](CROSS_LANGUAGE_EVALUATION.md)。下文旧版本报告保留作为历史记录。
 
 <!-- V050-QUALITY -->
-> 当前版本0.5.0：质量修复及真实/合成验证边界见 [V050_DELIVERY_REPORT.md](V050_DELIVERY_REPORT.md)。0.4.0测试和报告保留为历史记录。
+> 历史版本 0.5.0 的范围见 [功能验收矩阵](FEATURE_MATRIX.md)。0.4.0测试和报告保留为历史记录。
 
 # ScholarRAG-Agent 使用指南
 ## 启动
 PyCharm打开 `.`，解释器选择 `.venv\Scripts\python.exe`。运行Python类型的 **RAG - All Services**；若配置列表未刷新，右键根目录run_services.py → Run，同样启动前后端。Working Directory必须为项目根目录；单独前/后端运行项仍保留。
 命令行：`.\.venv\Scripts\python.exe run_services.py`。先停止旧的PyCharm运行再启动，避免8000/8501冲突。后台托管实例可用同一命令加 `--stop`，仅停止本项目记录的进程。
-本地前端 http://127.0.0.1:8501/ ，API文档 http://127.0.0.1:8000/docs 。公网试用：https://example.invalid/ ，仅电脑、服务和隧道持续运行时有效；临时隧道重启后可能换地址。
+本地前端 http://127.0.0.1:8501/ ，API文档 http://127.0.0.1:8000/docs 。本地部署完成后可访问前端。
 
 ## 连续科研问答
 1. 登录，在“文档库”上传PDF，等待索引就绪。侧栏选择正确知识库。

@@ -7,7 +7,7 @@ See [User Guide](USER_GUIDE.md), [Cross-Language Evaluation](CROSS_LANGUAGE_EVAL
 > 当前版本0.5.2：本地跨语言检索、实测结果与限制见 [交付报告](V052_DELIVERY_REPORT.md)、[评测报告](CROSS_LANGUAGE_EVALUATION.md)。下文旧版本报告保留作为历史记录。
 
 <!-- V050-QUALITY -->
-> 当前版本0.5.0：质量修复及真实/合成验证边界见 [V050_DELIVERY_REPORT.md](V050_DELIVERY_REPORT.md)。0.4.0测试和报告保留为历史记录。
+> 历史版本 0.5.0 的范围见 [功能验收矩阵](FEATURE_MATRIX.md)。0.4.0测试和报告保留为历史记录。
 
 <!-- SCHOLAR-DELIVERY -->
 > 2026-11-05：当前已升级至 ScholarRAG-Agent 0.4.0。请先阅读 [使用指南](USER_GUIDE.md)、[功能验收矩阵](FEATURE_MATRIX.md)、[测试报告](TEST_REPORT.md) 与 [评测报告](EVALUATION_REPORT.md)。以下历史说明保留供参考。
@@ -20,7 +20,7 @@ See [User Guide](USER_GUIDE.md), [Cross-Language Evaluation](CROSS_LANGUAGE_EVAL
 使用方法见 [中文指南](LOCAL_SETUP_GUIDE.md)，实际实现、特色与测试边界见 [升级报告](RESEARCH_UPGRADE_REPORT.md)。
 当前是通过本机功能验收的单实例企业化基础版；正式企业上线仍需组织接入、安全、负载和真实业务数据验收。下方保留原开源项目说明。
 
-> Windows 本地部署、DeepSeek 配置和 PyCharm 一键启动请先阅读 [中文指南](LOCAL_SETUP_GUIDE.md) 与 [实际部署报告](DEPLOYMENT_REPORT.md)。依赖已固定版本，使用项目 `.venv`；密钥仅填写根目录 `.env`，不要写进源码。下方保留原仓库介绍与历史示例。
+> Windows 本地部署、DeepSeek 配置和 PyCharm 一键启动请先阅读 [中文指南](LOCAL_SETUP_GUIDE.md) 。依赖已固定版本，使用项目 `.venv`；密钥仅填写根目录 `.env`，不要写进源码。下方保留原仓库介绍与历史示例。
 
 This is the **production-ready refactor** of [rag-bot-chroma](https://github.com/Zlash65/rag-bot-chroma), introducing a real separation between frontend (UI) and backend (logic) using **Streamlit** and **FastAPI** respectively. This modular architecture helps in scaling, extending, and deploying the bot in real-world environments.
 
