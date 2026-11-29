@@ -1,0 +1,29 @@
+services:
+  backend:
+    build: .
+    env_file: .env
+    environment:
+      RAG_AUTH_MODE: accounts
+      RAG_ALLOWED_HOSTS: backend,127.0.0.1,localhost
+    volumes:
+      - scholar-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+  frontend:
+    build: .
+    working_dir: /app/client
+    command: [python, -m, streamlit, run, app.py, --server.address=0.0.0.0, --server.port=8501, --server.headless=true]
+    environment:
+      API_URL: http://backend:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  scholar-data:

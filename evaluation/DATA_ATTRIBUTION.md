@@ -1,0 +1,1 @@
+ScholarRAG-Agent uses the QASPER dataset by Dasigi et al. (2021), available under CC BY 4.0: https://huggingface.co/datasets/allenai/qasper. The included Chinese question variants are translations used for this project. See https://aclanthology.org/2021.naacl-main.365/ for the original paper and https://creativecommons.org/licenses/by/4.0/ for the dataset terms.
